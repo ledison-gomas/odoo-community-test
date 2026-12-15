@@ -1,15 +1,1 @@
 
-{
-  "name": "Odoo Community Development",
-  "dockerComposeFile": "../docker-compose.yml",
-  "service": "odoo",
-  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
-  "forwardPorts": [8069],
-  "portsAttributes": {
-    "8069": {
-      "label": "Odoo ERP",
-      "onAutoForward": "openBrowser"
-    }
-  },
-  "shutdownAction": "stopCompose"
-}
